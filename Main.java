@@ -47,9 +47,10 @@ public class Main {
 
 
                     case 2:
+                         scan.nextLine();
+
                         System.out.println("Enter brand");
                         String brandBike = scan.nextLine();
-                        scan.nextLine();
 
                         System.out.println("Enter hour");
                         int hourBike = scan.nextInt();
@@ -62,9 +63,9 @@ public class Main {
 
 
                     case 3:
+                        scan.nextLine();
                         System.out.println("Enter type");
                         String type = scan.nextLine();
-                        scan.nextLine();
 
                         System.out.println("Enter week");
                         int week = scan.nextInt();
